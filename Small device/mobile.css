@@ -1,4 +1,4 @@
-@media (max-width: 768px) {
+@media (max-width:776px) {
 
   .menu-toggle {
     display: block;
@@ -18,7 +18,7 @@
     overflow: hidden;
     transition: 0.3s ease;
     z-index: -1;
-  
+
   }
 
   .nav-links.active {
@@ -29,4 +29,162 @@
   .nav-btn {
     display: none;
   }
+  /* hero section  */
+  .main_hero_section {
+    height: 80vh;
+    padding:30px 15px;
+      background-size: cover;
+
 }
+.main_hero_section .left_side {
+    width: 100%;
+}
+.left_side h1 {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 100px;
+}
+
+  /* about us section */
+  .about-us-container {
+    flex-direction: column-reverse;
+    padding: 10px 15px;
+  }
+
+  .left_img_container {
+    width: 100%;
+    grid-template-columns: auto;
+
+  }
+
+  .left_img_container img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .about-us-container .right_container {
+    width: 100%;
+  }
+
+  /* service section  */
+  .Services_Section {
+    padding: 60px 15px;
+  }
+
+  .services_card {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 40px;
+    justify-content: center;
+    margin-top: 30px;
+
+  }
+
+  .services_card .card {
+    width: 100%;
+    height: 100%;
+
+  }
+
+  .Services_Section .heading h3 {
+    font-size: 24px;
+  }
+
+  .services_card .card p {
+    font-size: 14px;
+  }
+
+  /*---------- doctor section ----------- */
+
+  .Doctors_Section {
+    padding: 100px 15px;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  .Doctors_Section .heading_section {
+    width: 100%;
+  }
+
+  .Doctors_Section .doctors {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto;
+    gap: 20px;
+
+  }
+
+  .doctors .card {
+    width: 100%;
+    position: relative;
+
+  }
+
+  .heading_section button {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+
+  .Doctors_Section .heading_section p {
+    font-size: 18px;
+  }
+
+  .card .content p {
+    font-size: 14px;
+  }
+
+  /* form  */
+  .main_cta_container {
+    height: 60vh;
+  }
+
+
+  .email_container form {
+    width: 100%;
+  }
+
+  .email_container form input[type="email"] {
+    width: 100%;
+
+  }
+
+  .email_container form input[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+  }
+  /* footer  */
+
+ .main_footer_container {
+    padding: 50px 15px;
+  }
+
+ footer {
+    grid-template-columns: auto ;
+    
+}
+.footer_logo {
+    width: 100%;
+}
+footer .Quick_Links {
+    width: 100%;
+}
+.footer_logo p {
+    line-height: 30px;
+}
+footer .Contact_Info {
+    margin-top: 50px;
+}
+
+/* copy_right_text  */
+
+.main_footer_container .copy_right_text{
+    margin: 20px 15px;
+    text-align: center;
+}
+
+  
+}
+
+
+ 
