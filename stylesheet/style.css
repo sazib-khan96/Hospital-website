@@ -10,7 +10,9 @@
     --textColor: #766E61;
     --font-family: "Poppins", sans-serif;
 }
-
+html{
+    scroll-behavior: smooth;
+}
 /* advance class  */
 .text {
     font-size: 18px;
@@ -24,6 +26,10 @@
 .nav_bg {
     background-color: var(--primaryColor);
     padding: 12px 0px;
+     position: sticky;
+    top: 5px;
+    left: 0;
+    z-index: 9999;
 }
 
 .navbar {
@@ -38,6 +44,7 @@
     border-bottom: 1px solid rgba(255, 255, 255, 0.494);
     border-left: 1px solid rgba(255, 255, 255, 0.494);
     border-radius: 50px;
+   
 }
 
 .logo {
@@ -57,15 +64,26 @@
     text-decoration: none;
     color: var(--textColor);
     font-weight: 700;
+    transition: 0.6s all;
+    font-size: 18px;
+
+}
+.nav-links a:hover{
+    color: var(--buttonColor);
+}
+.nav-links a:active{
+    color: var(--buttonColor);
 }
 
 /* CTA BUTTON */
 .nav-btn {
     background: var(--buttonColor);
     color: #fff;
-    padding: 10px 18px;
-    border-radius: 8px;
+    padding: 16px 32px;
+    border-radius: 50px;
     text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
 }
 
 /* HAMBURGER */
@@ -73,6 +91,9 @@
     display: none;
     font-size: 22px;
     cursor: pointer;
+}
+.menu-toggle:active{
+    transform: rotate(360deg);
 }
 
 /*--------------------- main_hero_section --------------- */
@@ -115,7 +136,7 @@
 }
 
 .hero_btn_aria button {
-    padding: 16px 28px;
+    padding: 18px 32px;
     border: none;
     background-color: var(--buttonColor);
     border-radius: 50px;
@@ -124,11 +145,13 @@
 .hero_btn_aria button i {
     color: white;
     margin-left: 15px;
+    font-weight: 700;
 }
 
 .hero_btn_aria button a {
     text-decoration: none;
     color: white;
+    font-size: 18px;
 }
 
 /*------------------ about-us-container ---------- */
@@ -265,6 +288,7 @@ font-size: 18px;
 
 .services_card .card .icon i {
     color: white;
+    font-weight: 700;
 }
 
 .services_card .card h3 {

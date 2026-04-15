@@ -1,5 +1,13 @@
 @media (max-width:776px) {
 
+  .nav_bg {
+    background-color: var(--primaryColor);
+    padding: 12px 0px;
+     position: initial;
+    
+    z-index: 9999;
+}
+
   .menu-toggle {
     display: block;
   }
@@ -40,9 +48,14 @@
     width: 100%;
 }
 .left_side h1 {
-    font-size: 40px;
-    font-weight: 500;
+    font-size: 56px;
+    font-weight: 700;
     margin-bottom: 100px;
+    color: rgb(72, 72, 72);
+}
+.left_side p{
+  color: rgb(255, 255, 255);
+  font-size: 18px;
 }
 
   /* about us section */
@@ -59,6 +72,7 @@
 
   .left_img_container img {
     width: 100%;
+    height: auto;
     border-radius: 10px;
   }
 
@@ -68,12 +82,15 @@
 
   /* service section  */
   .Services_Section {
-    padding: 60px 15px;
+    padding: 60px 20px;
+  }
+  .Services_Section p{
+    font-size: 18px;
   }
 
   .services_card {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: auto ;
     gap: 40px;
     justify-content: center;
     margin-top: 30px;
@@ -87,11 +104,11 @@
   }
 
   .Services_Section .heading h3 {
-    font-size: 24px;
+    font-size: 32px;
   }
 
   .services_card .card p {
-    font-size: 14px;
+    font-size: 18px;
   }
 
   /*---------- doctor section ----------- */
@@ -110,19 +127,20 @@
   .Doctors_Section .doctors {
     width: 100%;
     display: grid;
-    grid-template-columns: auto;
+    grid-template-columns: auto auto;
     gap: 20px;
 
   }
 
   .doctors .card {
     width: 100%;
+    border-radius: 8px;
     position: relative;
 
   }
 
   .heading_section button {
-    font-size: 16px;
+    font-size: 32px;
     padding: 10px 20px;
   }
 

@@ -8,6 +8,7 @@ toggle.addEventListener("click", () => {
 
 
 
+// FAq section 
 
 const items = document.querySelectorAll(".faq-item");
 
