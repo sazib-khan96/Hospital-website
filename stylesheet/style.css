@@ -218,7 +218,7 @@ font-size: 18px;
 
 .left_img_container img {
     width: 300px;
-    border-radius: 10px;
+    border-radius: 100px 5px 100px 5px;
 }
 
 /*--------------- Our Services Section ------------- */
