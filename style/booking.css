@@ -3,6 +3,13 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root{
+     --font-family: "Montserrat", sans-serif;
+}
+body {
+    min-height: auto;
+}
+
 /* hero_container  */
 .hero_container{
    background-image:url("../img/contact\ page\ bg.jpg");
@@ -12,15 +19,40 @@
     background-color: blanchedalmond;
     margin-bottom: 60px;
 }
+.hero_container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40vh;
+    background: rgba(0, 0, 0, 0.2); /* overlay color */
+}
 .hero_container .hero_banner{
     max-width: 1250px;
     margin: 0 auto;
     text-align: center;
     align-content: center;
-    height: 60vh;
+    height: 40vh;
+    z-index: 33;
 }
+
 .hero_banner h3{
-    font-size: 64px;
+    font-size: 42px;
+    z-index: 22;
+    color: rgb(255, 255, 255);
+}
+
+
+/* map xontainer  */
+.map_container{
+    margin: 50px 0px;
+}
+.map {
+    width: 1250px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
 }
 /* form section  */
 .main_form{
@@ -47,14 +79,31 @@
     margin-bottom: 20px;
  }
 .left_container .fitures{
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+    row-gap: 10px;
     
 }
 .fitures .child{
-    padding: 15px;
-    margin-top: 50px;
+    padding: 20px;
+    margin-top: 30px;
    background-color: rgb(241, 241, 241);
    border-radius: 8px;
+}
+.fitures .child .icon_box{
+    height: 50px;
+    width: 50px;
+    background-color:rgb(156, 203, 248) ;
+    justify-items: center;
+    align-content: center;
+    border-radius: 50px;
+    margin-bottom: 20px;
+}
+.child .icon_box i{
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-items: center;
 }
 .right_container{
     border-radius: 8px;
@@ -90,7 +139,7 @@
     justify-items: space-between;
 }
 .date_time_aria input[type='time']{
-    width: 50%;
+   flex: 1;
     
 }
 .date_time_aria input[type='date']{

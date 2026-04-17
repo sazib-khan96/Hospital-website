@@ -6,38 +6,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Online Booking </title>
     <link rel="stylesheet" href="../style/booking.css">
+
+    <!-- css connect  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- index css page add  -->
+    <!-- stylesheet add  -->
+    <link rel="stylesheet" href="../stylesheet/style.css">
+<!-- font-awesome cdn add  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 
 <body>
     <!-- hero section  -->
-     <section class="hero_container">
+    <section class="hero_container">
         <div class="hero_banner">
             <h3>Contact us</h3>
         </div>
-     </section>
+    </section>
     <!-- form section  -->
     <section>
         <div class="main_form">
             <div class="left_container">
                 <h2>Your health is our priority. We offer modern treatment with compassionate care.</h2>
-                <p>Your health is our priority. We offer modern treatment with compassionate care, ensuring every patient receives personalized attention and the highest standard of medical service. Our experienced doctors and advanced facilities are here to support your well-being at every step.</p>
+                <p>Your health is our priority. We offer modern treatment with compassionate care, ensuring every
+                    patient receives personalized attention and the highest standard of medical service. Our experienced
+                    doctors and advanced facilities are here to support your well-being at every step.</p>
                 <div class="fitures">
-                   <div class="child">
-                     <h3>Easy Booking</h3>
-                   </div>
-                   <div  class="child">
-                     <h3>24/7 Support</h3>
-                   </div>
-                   <div  class="child">
-                     <h3>Qualified Doctors</h3>
-                   </div>
-                   <div  class="child">
-                     <h3>Fast Service</h3>
-                   </div>
+                    <div class="child">
+                       <div class="icon_box">
+                        <i class="fa-solid fa-headphones"></i>
+                       </div>
+                        <h3>Easy Booking</h3>
+                    </div>
+
+                    <div class="child">
+                        <div class="icon_box">
+                            <i class="fa-solid fa-hand-holding-hand"></i>
+                        </div>
+                        <h3>24/7 Support</h3>
+                    </div>
+
+                    <div class="child">
+                        <div class="icon_box">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h3>Qualified Doctors</h3>
+                    </div>
+                    <div class="child">
+                        <div class="icon_box" >
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                        <h3>Fast Service</h3>
+                    </div>
                 </div>
             </div>
             <div class="right_container">
-                <h2>Book a Doctor</h2>
+                <h2>Appointment Details</h2>
                 <form action="">
                     <input type="text" placeholder="Enter your name">
                     <input type="email" placeholder="Enter your email">
@@ -65,7 +95,7 @@
                     </div>
                     <div class="date_time_aria">
                         <input type="date" name="Date">
-                        <input type="time" name ="time">
+                        <input type="time" name="time">
                     </div>
                     <textarea name="message" id="message" placeholder="Additional Message"></textarea>
                     <input type="submit" value="Book Appointment">
@@ -74,6 +104,49 @@
 
             </div>
         </div>
+    </section>
+
+    <!-- location container  -->
+    <section>
+        <div class="map_container">
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d236153.61522570817!2d91.81903704999999!3d22.35739545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30acd8a64095dfd3%3A0x5015cc5bcb6905d9!2sChattogram!5e0!3m2!1sen!2sbd!4v1776436215410!5m2!1sen!2sbd"
+                    width="1250" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- footer container  -->
+    <section class="main_footer_container">
+        <footer>
+            <div class="footer_logo">
+                <h3>MediCare</h3>
+                <p>Providing trusted healthcare where science and empathy come together. We are committed to delivering
+                    quality medical services with compassion and care.</p>
+            </div>
+            <div class="Quick_Links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Doctors</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="Contact_Info">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Address: Chattogram, Bangladesh</li>
+                    <li>Phone: +880 1234 567 890</li>
+                    <li>Email: info@medicare.com</li>
+                </ul>
+            </div>
+        </footer>
+        <p class="copy_right_text">© 2026 MediCare. All rights reserved.</p>
     </section>
 </body>
 

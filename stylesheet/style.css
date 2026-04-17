@@ -8,8 +8,10 @@
     --primaryColor: #E7D5C6;
     --buttonColor: #C26B40;
     --textColor: #766E61;
-    --font-family: "Poppins", sans-serif;
+    --font-family: "Montserrat", sans-serif;
 }
+
+
 html{
     scroll-behavior: smooth;
 }
